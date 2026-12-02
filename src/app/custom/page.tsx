@@ -66,7 +66,7 @@ export default function CustomPage() {
         eyebrow="Bespoke Commissions"
         title="Made for one hand."
         body="Roughly half of what leaves the atelier was never in a collection. Customization is central to how this house works, and has been since the beginning."
-        frame={92}
+        frame={440}
         breadcrumb={[{ href: "/", label: "Home" }]}
       />
 

@@ -18,7 +18,7 @@ export default function PageHero({
   eyebrow: string;
   title: string;
   body?: string;
-  /** Index into /frames/ultra. */
+  /** Index into /frames/hero/ultra (the house film, 1–536). */
   frame: number;
   breadcrumb?: { href: string; label: string }[];
   compact?: boolean;
@@ -31,7 +31,7 @@ export default function PageHero({
       }`}
     >
       <Image
-        src={`/frames/ultra/frame-${String(frame).padStart(4, "0")}.webp`}
+        src={`/frames/hero/ultra/frame-${String(frame).padStart(4, "0")}.webp`}
         alt=""
         fill
         priority

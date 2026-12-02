@@ -26,6 +26,24 @@ const STORY = [
   "Today, the company embodies the philosophy of quiet luxury — pieces that speak through exceptional craftsmanship rather than excess. Our designs are refined, versatile, and created for those who appreciate understated elegance. While our values remain rooted in tradition, our approach continues to evolve with the lifestyles and tastes of each new generation.",
 ];
 
+/**
+ * The founders. Portraits are 4:5 and live in /public/photos/founders. `bio` is
+ * optional — a card without one simply shows name and title, so nothing is
+ * claimed that the house has not written itself.
+ */
+const FOUNDERS: { name: string; title: string; photo: string; bio?: string }[] = [
+  {
+    name: "Ayushi Khater",
+    title: "Founder",
+    photo: "/photos/founders/ayushi-khater.webp",
+  },
+  {
+    name: "Sanjay Kothari",
+    title: "Founder",
+    photo: "/photos/founders/sanjay-kothari.webp",
+  },
+];
+
 const CRAFT = [
   "Our expertise in fine diamond jewelry and illusion settings allows us to create pieces that maximize light, brilliance, and visual impact while maintaining elegance and wearability. From timeless classics to contemporary designs, every piece reflects precision, artistry, and meticulous attention to detail.",
   "At Anju Diam Co., Ltd., luxury is also personal. We understand that every client has a unique vision, which is why customization is central to our philosophy. Whether reimagining a classic silhouette or bringing a bespoke design to life, we work closely with every client to create jewelry that is deeply personal and enduring.",
@@ -61,7 +79,7 @@ export default function AboutPage() {
         eyebrow={`Bangkok · Since ${site.founded}`}
         title="True luxury begins with uncompromising quality."
         body="More than three decades of fine natural diamond jewellery, built on knowledge before craftsmanship."
-        frame={232}
+        frame={500}
         breadcrumb={[{ href: "/", label: "Home" }]}
       />
 
@@ -79,6 +97,52 @@ export default function AboutPage() {
             {STORY.map((paragraph, index) => (
               <Reveal key={index} delay={index * 100}>
                 <p className="measure mb-8 body-lg text-graphite/75">{paragraph}</p>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── The founders ──────────────────────────────────────────────────── */}
+      <section id="founders" className="bg-ivory py-28 md:py-40">
+        <div className="shell">
+          <SectionHeading
+            eyebrow="The Founders"
+            align="center"
+            title="The people behind the house."
+            body={`Meet the founders of ${site.legalName}, the Bangkok house behind every piece in these collections.`}
+          />
+
+          <div className="mx-auto mt-20 grid max-w-4xl gap-16 sm:grid-cols-2 sm:gap-12 lg:gap-20">
+            {FOUNDERS.map((founder, index) => (
+              <Reveal key={founder.name} delay={index * 140} as="figure" className="mx-auto w-full max-w-[26rem]">
+                <div className="relative">
+                  {/* Offset gold keyline, so the portrait reads as a framed print. */}
+                  <div
+                    aria-hidden
+                    className="absolute inset-0 translate-x-3 translate-y-3 border border-gold/60"
+                  />
+                  <div className="relative aspect-[4/5] overflow-hidden bg-sand">
+                    <Image
+                      src={founder.photo}
+                      alt={`Portrait of ${founder.name}, ${founder.title} of ${site.legalName}`}
+                      fill
+                      quality={90}
+                      sizes="(min-width: 640px) 416px, 90vw"
+                      className="object-cover object-[50%_18%]"
+                    />
+                  </div>
+                </div>
+
+                <figcaption className="mt-10 text-center">
+                  <p className="display-sm text-plum">{founder.name}</p>
+                  <p className="label mt-4 text-gold-deep">{founder.title}</p>
+                  {founder.bio && (
+                    <p className="mx-auto mt-5 max-w-[34ch] text-sm font-light leading-relaxed text-graphite/70">
+                      {founder.bio}
+                    </p>
+                  )}
+                </figcaption>
               </Reveal>
             ))}
           </div>
@@ -142,7 +206,7 @@ export default function AboutPage() {
       {/* ── Timeline ──────────────────────────────────────────────────────── */}
       <section data-nav-tone="light" className="relative isolate overflow-hidden bg-ink py-28 text-ivory md:py-40">
         <Image
-          src="/frames/ultra/frame-0166.webp"
+          src="/frames/hero/ultra/frame-0175.webp"
           alt=""
           fill
           sizes="100vw"

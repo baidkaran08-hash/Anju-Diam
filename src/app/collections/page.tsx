@@ -33,7 +33,7 @@ export default async function CollectionsPage({
         eyebrow="The Catalogue"
         title="Every piece in the house."
         body="Two hundred pieces from the Bangkok atelier, each in natural diamond and 18-karat gold. Browse by collection, or write to us for pricing — a great deal of what we make never appears here."
-        frame={118}
+        frame={200}
         breadcrumb={[{ href: "/", label: "Home" }]}
       />
 

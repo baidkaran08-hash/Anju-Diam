@@ -15,7 +15,7 @@ import { categories, site, houseStandard } from "@/lib/site";
 
 export const revalidate = 300;
 
-const frame = (index: number) => `/frames/ultra/frame-${String(index).padStart(4, "0")}.webp`;
+const frame = (index: number) => `/frames/hero/ultra/frame-${String(index).padStart(4, "0")}.webp`;
 
 const STANDARD = [
   { value: String(site.founded), label: "Founded in Bangkok" },
@@ -187,7 +187,7 @@ export default async function HomePage() {
       {/* ── Bespoke ───────────────────────────────────────────────────────── */}
       <section data-nav-tone="light" className="relative isolate overflow-hidden bg-ink py-32 text-ivory md:py-44">
         <Image
-          src={frame(196)}
+          src={frame(450)}
           alt=""
           fill
           sizes="100vw"

@@ -28,7 +28,7 @@ export default function ContactPage() {
         eyebrow="Contact"
         title="Come and see them."
         body="Diamonds are difficult to judge on a screen. If you are in Bangkok, the door is open — and if you are not, we will send whatever you need to decide."
-        frame={54}
+        frame={30}
         compact
         breadcrumb={[{ href: "/", label: "Home" }]}
       />

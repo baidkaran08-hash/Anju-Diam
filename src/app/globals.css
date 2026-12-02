@@ -268,6 +268,50 @@
   }
 }
 
+/* The hero copy panel. The film changes from a pale backdrop to a dark
+   burgundy dress to a bare forearm within one scroll, so no single type colour
+   can read on it directly. The copy sits on a deep plum pane instead: heavy
+   enough (about 78%) that ivory type holds at least 6:1 over every frame,
+   blurred and saturated so the picture still glows through it. */
+@utility glass-copy {
+  position: relative;
+  background-color: color-mix(in srgb, var(--color-plum) 78%, transparent);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid color-mix(in srgb, var(--color-gold) 30%, transparent);
+  box-shadow:
+    inset 0 1px 0 0 color-mix(in srgb, white 18%, transparent),
+    0 28px 70px -24px color-mix(in srgb, var(--color-ink) 75%, transparent);
+
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    background-color: color-mix(in srgb, var(--color-plum) 94%, transparent);
+  }
+}
+
+/* Hero copy type, sized for reading on a moving picture. */
+@utility hero-label {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+@utility hero-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 3.5vw, 3.4rem);
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  font-weight: 400;
+}
+
+@utility hero-body {
+  font-size: clamp(1rem, 1.3vw, 1.2rem);
+  line-height: 1.65;
+  font-weight: 400;
+}
+
 /* For light grounds — ivory sections, the catalogue control bar. */
 @utility glass-light {
   position: relative;

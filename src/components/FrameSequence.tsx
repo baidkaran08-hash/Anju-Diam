@@ -40,6 +40,8 @@ type Props = {
   children: (state: { progress: number; index: number; chapter: Chapter }) => React.ReactNode;
   poster?: string;
   scrollHeightVh?: number;
+  /** Sets data-nav-tone so the site header reads correctly over the film. */
+  navTone?: "light" | "dark";
 };
 
 /**
@@ -71,6 +73,7 @@ export default function FrameSequence({
   children,
   poster,
   scrollHeightVh = 700,
+  navTone,
 }: Props) {
   const sequenceRef = useRef<HTMLDivElement>(null);
   const stageRef = useRef<HTMLDivElement>(null);
@@ -208,7 +211,8 @@ export default function FrameSequence({
       const drawWidth = image.naturalWidth * coverScale;
       const drawHeight = image.naturalHeight * coverScale;
       const x = (width - drawWidth) / 2;
-      const y = tier === "mobile" ? height * 0.3 - drawHeight / 2 : (height - drawHeight) / 2;
+      // Mobile: flush to the top, so no bare band shows behind the header.
+      const y = tier === "mobile" ? 0 : (height - drawHeight) / 2;
 
       ctx!.drawImage(image, x, y, drawWidth, drawHeight);
       lastDrawn = resolved;
@@ -396,6 +400,7 @@ export default function FrameSequence({
       style={{ height: `${scrollHeightVh}vh` }}
       className="relative"
       aria-label="The house film"
+      data-nav-tone={navTone}
     >
       <div ref={stageRef} className="grain sticky top-0 h-[100svh] w-full overflow-hidden bg-[#A48769]">
         {poster && (
@@ -410,7 +415,7 @@ export default function FrameSequence({
           ref={canvasRef}
           className="absolute inset-0 block h-full w-full"
           role="img"
-          aria-label="A woman wearing an Anju Diam natural diamond necklace, chandelier earrings, a ruby ring and a diamond bracelet against a warm champagne backdrop, as the camera moves slowly in."
+          aria-label="A model wearing Anju Diam natural diamond jewellery — emerald and diamond earrings, a wave-line diamond necklace, a double-row diamond bracelet and an emerald halo ring — as the camera moves slowly across each piece and then draws back to the full portrait."
         />
 
         {!ready && (

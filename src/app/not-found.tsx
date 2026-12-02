@@ -7,7 +7,7 @@ export default function NotFound() {
   return (
     <section data-nav-tone="light" className="grain vignette relative isolate flex min-h-[80svh] items-center overflow-hidden bg-ink text-ivory">
       <Image
-        src="/frames/ultra/frame-0140.webp"
+        src="/frames/hero/ultra/frame-0405.webp"
         alt=""
         fill
         sizes="100vw"

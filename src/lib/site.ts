@@ -86,7 +86,7 @@ export const categories: CategoryDefinition[] = [
     shortName: "Rings",
     blurb:
       "Solitaires, illusion-set clusters and stacking bands. Every shank is finished by hand so the piece sits flat and wears comfortably all day.",
-    frame: 34,
+    frame: 420,
   },
   {
     slug: "earrings",
@@ -95,7 +95,7 @@ export const categories: CategoryDefinition[] = [
     shortName: "Earrings",
     blurb:
       "Studs that read larger than their carat weight, and drops engineered to swing true. Posts and backs are 18-karat throughout, never plated.",
-    frame: 96,
+    frame: 60,
   },
   {
     slug: "necklaces",
@@ -104,7 +104,7 @@ export const categories: CategoryDefinition[] = [
     shortName: "Necklaces",
     blurb:
       "Rivieres, pendants and tennis lines. Each link is articulated individually so the piece follows the collarbone instead of fighting it.",
-    frame: 158,
+    frame: 150,
   },
   {
     slug: "bracelets",
@@ -113,7 +113,7 @@ export const categories: CategoryDefinition[] = [
     shortName: "Bracelets",
     blurb:
       "Tennis bracelets and fine bangles with concealed box clasps and a double catch — the detail that separates jewellery from an accessory.",
-    frame: 220,
+    frame: 300,
   },
   {
     slug: "gifting",
@@ -122,7 +122,7 @@ export const categories: CategoryDefinition[] = [
     shortName: "Gifting",
     blurb:
       "Pieces chosen to be given. Pendants, lockets and fine bracelets that suit a birthday, an anniversary or a thank-you — boxed, carded and ready to hand over.",
-    frame: 282,
+    frame: 515,
   },
 ];
 

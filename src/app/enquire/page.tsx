@@ -27,7 +27,7 @@ export default function EnquirePage() {
         eyebrow="Enquire"
         title="Write to the house."
         body="A question about a piece, a commission, a resize, or an honest opinion on a quote from somewhere else. All of it comes to the same desk."
-        frame={112}
+        frame={340}
         compact
         breadcrumb={[{ href: "/", label: "Home" }]}
       />
