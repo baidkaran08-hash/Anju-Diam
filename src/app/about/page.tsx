@@ -33,14 +33,14 @@ const STORY = [
  */
 const FOUNDERS: { name: string; title: string; photo: string; bio?: string }[] = [
   {
-    name: "Ayushi Khater",
-    title: "Founder",
-    photo: "/photos/founders/ayushi-khater.webp",
-  },
-  {
     name: "Sanjay Kothari",
     title: "Founder",
     photo: "/photos/founders/sanjay-kothari.webp",
+  },
+  {
+    name: "Ayushi Khater",
+    title: "Founder",
+    photo: "/photos/founders/ayushi-khater.webp",
   },
 ];
 

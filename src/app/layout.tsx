@@ -6,7 +6,6 @@ import "./globals.css";
 import { site, social } from "@/lib/site";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
-import Cursor from "@/components/Cursor";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { CartProvider } from "@/components/CartProvider";
 import { CurrencyProvider } from "@/components/CurrencyProvider";
@@ -89,7 +88,6 @@ export default async function RootLayout({ children }: { children: React.ReactNo
 
         <CurrencyProvider initialCurrency={currency} rates={rates}>
           <CartProvider>
-            <Cursor />
             <SiteHeader />
             <main id="main">{children}</main>
             <SiteFooter />
