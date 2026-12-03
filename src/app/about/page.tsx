@@ -38,6 +38,11 @@ const FOUNDERS: { name: string; title: string; photo: string; bio?: string }[] =
     photo: "/photos/founders/sanjay-kothari.webp",
   },
   {
+    name: "Akshay Kothari",
+    title: "Founding Member",
+    photo: "/photos/founders/akshay-kothari.webp",
+  },
+  {
     name: "Ayushi Khater",
     title: "Founder",
     photo: "/photos/founders/ayushi-khater.webp",
@@ -113,7 +118,7 @@ export default function AboutPage() {
             body={`Meet the founders of ${site.legalName}, the Bangkok house behind every piece in these collections.`}
           />
 
-          <div className="mx-auto mt-20 grid max-w-4xl gap-16 sm:grid-cols-2 sm:gap-12 lg:gap-20">
+          <div className="mx-auto mt-20 grid max-w-6xl gap-16 md:grid-cols-3 md:gap-10 lg:gap-14">
             {FOUNDERS.map((founder, index) => (
               <Reveal key={founder.name} delay={index * 140} as="figure" className="mx-auto w-full max-w-[26rem]">
                 <div className="relative">
@@ -128,7 +133,7 @@ export default function AboutPage() {
                       alt={`Portrait of ${founder.name}, ${founder.title} of ${site.legalName}`}
                       fill
                       quality={90}
-                      sizes="(min-width: 640px) 416px, 90vw"
+                      sizes="(min-width: 768px) 360px, 90vw"
                       className="object-cover object-[50%_18%]"
                     />
                   </div>
